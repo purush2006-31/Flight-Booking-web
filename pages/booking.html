@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger Details & Checkout - FlyNest</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER / NAVIGATION BAR
+         ========================================== -->
+    <header class="header sticky">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                </svg>
+                FlyNest
+            </a>
+
+            <nav class="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="flights.html" class="nav-link active">Flights</a>
+                <a href="../index.html#destinations" class="nav-link">Destinations</a>
+                <a href="offers.html" class="nav-link">Offers</a>
+                <a href="my-bookings.html" class="nav-link">My Bookings</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn-icon theme-toggle" title="Toggle Theme"></button>
+                <span class="menu-toggle">☰</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN LAYOUT: FORM & CHECKOUT
+         ========================================== -->
+    <main class="container checkout-container" style="margin-top: var(--header-height); padding-bottom: 80px;">
+        
+        <!-- Passenger Details Form Box -->
+        <section class="checkout-form-box animate-on-scroll" data-animation="animate-slide-up">
+            <h3 class="form-title">Passenger Information</h3>
+            <p style="color:var(--text-secondary); font-size:0.9rem; margin-top:-16px; margin-bottom:24px;">Please ensure all details match your passport exactly.</p>
+            
+            <form id="passenger-form" class="checkout-form">
+                
+                <div class="form-group">
+                    <label for="pass-name">Full Name *</label>
+                    <input type="text" id="pass-name" placeholder="John Doe" required>
+                    <span class="form-error-msg"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-email">Email Address *</label>
+                    <input type="email" id="pass-email" placeholder="john.doe@example.com" required>
+                    <span class="form-error-msg"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-phone">Phone Number *</label>
+                    <input type="tel" id="pass-phone" placeholder="+1 234 567 890" required>
+                    <span class="form-error-msg"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-passport">Passport Number *</label>
+                    <input type="text" id="pass-passport" placeholder="A12345678" required>
+                    <span class="form-error-msg"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-nationality">Nationality *</label>
+                    <select id="pass-nationality" required>
+                        <option value="United States">United States</option>
+                        <option value="United Kingdom">United Kingdom</option>
+                        <option value="Singapore">Singapore</option>
+                        <option value="United Arab Emirates">United Arab Emirates</option>
+                        <option value="Germany">Germany</option>
+                        <option value="France">France</option>
+                        <option value="Australia">Australia</option>
+                        <option value="Japan">Japan</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-dob">Date of Birth *</label>
+                    <input type="date" id="pass-dob" required>
+                    <span class="form-error-msg"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-gender">Gender *</label>
+                    <select id="pass-gender" required>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-full-width">
+                    <label for="pass-address">Address *</label>
+                    <input type="text" id="pass-address" placeholder="123 Street Name, City, Country" required>
+                    <span class="form-error-msg"></span>
+                </div>
+
+                <!-- Baggage Option Selections -->
+                <div class="form-full-width baggage-selector" style="margin-top: 24px;">
+                    <h4 style="font-size:1.1rem; font-weight:700; margin-bottom:12px;">Add Baggage Options</h4>
+                    
+                    <div class="baggage-option active" data-cost="0">
+                        <div style="display:flex; align-items:center; gap:12px;">
+                            <input type="radio" name="baggage-select" checked>
+                            <div>
+                                <strong>Standard baggage allowance</strong>
+                                <p style="font-size:0.75rem; color:var(--text-secondary)">Cabin: 7kg &bull; Checked: 23kg</p>
+                            </div>
+                        </div>
+                        <span style="font-weight:700; color:var(--success);">Free</span>
+                    </div>
+
+                    <div class="baggage-option" data-cost="35">
+                        <div style="display:flex; align-items:center; gap:12px;">
+                            <input type="radio" name="baggage-select">
+                            <div>
+                                <strong>Silver Luggage Booster (+10kg)</strong>
+                                <p style="font-size:0.75rem; color:var(--text-secondary)">Cabin: 7kg &bull; Checked: 33kg</p>
+                            </div>
+                        </div>
+                        <span style="font-weight:700;">+$35</span>
+                    </div>
+
+                    <div class="baggage-option" data-cost="60">
+                        <div style="display:flex; align-items:center; gap:12px;">
+                            <input type="radio" name="baggage-select">
+                            <div>
+                                <strong>Gold Luggage Booster (+20kg)</strong>
+                                <p style="font-size:0.75rem; color:var(--text-secondary)">Cabin: 10kg &bull; Checked: 43kg</p>
+                            </div>
+                        </div>
+                        <span style="font-weight:700;">+$60</span>
+                    </div>
+                </div>
+
+                <div class="form-full-width" style="margin-top: 24px;">
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding:14px 28px; font-size:1.05rem;">
+                        Confirm & Reserve Ticket ➔
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Dynamic checkout summary sidebar -->
+        <aside class="summary-sidebar animate-on-scroll" data-animation="animate-fade-in">
+            <div class="summary-card">
+                <h3 class="summary-title">Fare Summary</h3>
+                
+                <!-- Flight Mini summary loaded from storage -->
+                <div id="checkout-flight-summary" class="summary-flight-mini">
+                    <!-- Injected by script.js -->
+                </div>
+
+                <div class="summary-fees">
+                    <div class="fee-row">
+                        <span>Base Fare:</span>
+                        <span id="fare-base">$0</span>
+                    </div>
+                    <div class="fee-row">
+                        <span>Seat Selection Charges:</span>
+                        <span id="fare-seats">$0</span>
+                    </div>
+                    <div class="fee-row">
+                        <span>Baggage Upgrades:</span>
+                        <span id="fare-baggage">$0</span>
+                    </div>
+                    <div class="fee-row">
+                        <span>Taxes & VAT (12%):</span>
+                        <span id="fare-tax">$0</span>
+                    </div>
+                    <div class="fee-row">
+                        <span>Convenience Fee:</span>
+                        <span id="fare-fee">$15</span>
+                    </div>
+                    <div class="fee-row">
+                        <span>Discount Coupon:</span>
+                        <span id="fare-discount">$0</span>
+                    </div>
+                    <div class="fee-row total">
+                        <span>Total Due:</span>
+                        <span id="fare-total">$0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promo coupon input box -->
+            <div class="summary-card">
+                <h4 style="font-size:0.95rem; font-weight:700; margin-bottom:12px;">Apply Promotion Coupon</h4>
+                <div class="promo-apply-box">
+                    <input type="text" id="promo-code-input" class="promo-input" placeholder="e.g. FLYNEST20">
+                    <button id="apply-promo-btn" class="btn btn-secondary btn-sm" style="padding: 10px 16px;">Apply</button>
+                </div>
+                <p style="font-size:0.75rem; color:var(--text-muted); margin-top:8px;">Valid coupons: FLYNEST20, STUDENT10, FESTIVAL15</p>
+            </div>
+
+            <a href="seat-selection.html" class="btn btn-secondary" style="width:100%;">
+                🡐 Back to Seats Selection
+            </a>
+        </aside>
+    </main>
+
+    <!-- ==========================================
+         BOOKING SUCCESS OVERLAY MODAL
+         ========================================== -->
+    <div id="booking-success-modal" class="modal-overlay">
+        <div class="modal-content text-center">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header-icon">✅</div>
+            <h2 style="font-size:1.75rem; font-weight:800;">Flight Booked Successfully!</h2>
+            <p style="color:var(--text-secondary); margin-top: 8px;">Your flight reservation is confirmed and ticket is generated.</p>
+            
+            <div class="modal-booking-id">
+                Booking ID: <span id="modal-booking-ref">FN-000000</span>
+            </div>
+
+            <div id="modal-booking-summary" style="text-align:left; font-size:0.9rem; background:var(--bg-surface-elevated); padding:16px 20px; border-radius:var(--radius-md); border:1px solid var(--border-glass); margin-bottom:24px; display:flex; flex-direction:column; gap:8px;">
+                <!-- Filled dynamically by script.js -->
+            </div>
+
+            <button id="modal-confirm-btn" class="btn btn-primary" style="width: 100%;">
+                View My Reservations
+            </button>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlyNest Ltd. All Flight details are simulator references.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="back-to-top">▲</div>
+
+    <!-- Core Javascript -->
+    <script src="../script.js"></script>
+</body>
+</html>

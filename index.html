@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlyNest - Premium Flight Booking & Reservations</title>
+    <meta name="description" content="Search, compare, and book flights to your favorite destinations worldwide with FlyNest. Experience luxury travel at the best prices.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER / NAVIGATION BAR
+         ========================================== -->
+    <header class="header">
+        <div class="container nav-container">
+            <!-- SVG Logo with Gradient -->
+            <a href="#" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="hsl(245, 85%, 62%)" />
+                            <stop offset="100%" stop-color="hsl(38, 92%, 56%)" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                </svg>
+                FlyNest
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="pages/flights.html" class="nav-link">Flights</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="pages/offers.html" class="nav-link">Offers</a>
+                <a href="pages/my-bookings.html" class="nav-link">My Bookings</a>
+                <a href="pages/about.html" class="nav-link">About</a>
+                <a href="pages/contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn-icon theme-toggle" title="Toggle Light/Dark Theme">
+                    <!-- Icon is injected dynamically in script.js -->
+                </button>
+                <a href="pages/flights.html" class="btn btn-primary btn-sm" style="padding: 8px 18px; font-size: 0.85rem;">Book Now</a>
+                <span class="menu-toggle">☰</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO BANNER SECTION
+         ========================================== -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-tag">🌟 Elevate Your Journey</span>
+                <h1 class="hero-title">Discover the World <span>With Luxury & Ease</span></h1>
+                <p class="hero-desc">FlyNest offers you the most seamless flight comparison and reservation experience. Book premium flights at unbeatable rates today.</p>
+                <div class="hero-btns">
+                    <a href="#search-form" class="btn btn-primary">Book Flight</a>
+                    <a href="#destinations" class="btn btn-secondary">Explore Destinations</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <div class="hero-image-card">
+                    <img src="assets/images/banners/hero_banner.png" alt="FlyNest Jet Cabin">
+                </div>
+                
+                <!-- Floating badge 1 -->
+                <div class="floating-badge badge-1">
+                    <div class="badge-icon flex-center">✈️</div>
+                    <div class="badge-info">
+                        <h4>500+ Routes</h4>
+                        <p>Global coverage</p>
+                    </div>
+                </div>
+
+                <!-- Floating badge 2 -->
+                <div class="floating-badge badge-2">
+                    <div class="badge-icon flex-center">⭐</div>
+                    <div class="badge-info">
+                        <h4>4.9/5 Rating</h4>
+                        <p>Customer reviews</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FLIGHT SEARCH FORM SECTION
+         ========================================== -->
+    <section id="search-form" class="search-container container">
+        <div class="search-box">
+            <div class="search-modes">
+                <span class="mode-btn active" data-mode="one-way">One Way</span>
+                <span class="mode-btn" data-mode="round-trip">Round Trip</span>
+            </div>
+            
+            <form class="search-grid">
+                <div class="search-field">
+                    <label for="search-from">From Airport</label>
+                    <div class="input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        <input type="text" id="search-from" placeholder="City or Airport (e.g. Dubai)" autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="search-field">
+                    <label for="search-to">To Airport</label>
+                    <div class="input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        <input type="text" id="search-to" placeholder="City or Airport (e.g. London)" autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="search-field">
+                    <label for="search-date">Departure Date</label>
+                    <div class="input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <input type="date" id="search-date">
+                    </div>
+                </div>
+
+                <div class="search-field" id="return-date-field" style="opacity: 0.4; pointer-events: none;">
+                    <label for="search-return-date">Return Date</label>
+                    <div class="input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <input type="date" id="search-return-date">
+                    </div>
+                </div>
+
+                <div class="search-field">
+                    <label for="search-passengers">Passengers</label>
+                    <div class="input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                        <select id="search-passengers">
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                            <option value="5">5 Passengers</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="search-field">
+                    <label for="search-class">Travel Class</label>
+                    <div class="input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L11 3z"/></svg>
+                        <select id="search-class">
+                            <option value="Economy">Economy</option>
+                            <option value="Premium Economy">Premium Economy</option>
+                            <option value="Business">Business</option>
+                            <option value="First Class">First Class</option>
+                        </select>
+                    </div>
+                </div>
+            </form>
+            
+            <div class="search-actions">
+                <div>
+                    <span style="font-size: 0.8rem; color:var(--text-secondary); display:block; margin-bottom: 6px; font-weight:600;">Recent Searches:</span>
+                    <div class="recent-searches-list" id="recent-searches-list">
+                        <!-- Loaded from localStorage in script.js -->
+                    </div>
+                </div>
+                <button type="submit" id="search-flights-btn" class="btn btn-accent">Search Flights ➔</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         POPULAR DESTINATIONS SECTION
+         ========================================== -->
+    <section id="destinations" class="animate-on-scroll" data-animation="animate-slide-up">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Exquisite getaways handpicked by our travel experts just for you</p>
+            </div>
+            
+            <div class="destination-grid">
+                <!-- Dubai -->
+                <div class="destination-card" data-code="DXB">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/dubai.png" alt="Dubai">
+                        <span class="dest-price-tag">From $350</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">Dubai</h3>
+                        <div class="dest-country">🇦🇪 United Arab Emirates</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+
+                <!-- Singapore -->
+                <div class="destination-card" data-code="SIN">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/singapore.png" alt="Singapore">
+                        <span class="dest-price-tag">From $420</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">Singapore</h3>
+                        <div class="dest-country">🇸🇬 Singapore</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+
+                <!-- London -->
+                <div class="destination-card" data-code="LHR">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/london.png" alt="London">
+                        <span class="dest-price-tag">From $380</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">London</h3>
+                        <div class="dest-country">🇬🇧 United Kingdom</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+
+                <!-- Paris -->
+                <div class="destination-card" data-code="CDG">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/paris.png" alt="Paris">
+                        <span class="dest-price-tag">From $410</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">Paris</h3>
+                        <div class="dest-country">🇫🇷 France</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+
+                <!-- New York -->
+                <div class="destination-card" data-code="JFK">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/newyork.png" alt="New York">
+                        <span class="dest-price-tag">From $320</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">New York</h3>
+                        <div class="dest-country">🇺🇸 United States</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+
+                <!-- Tokyo -->
+                <div class="destination-card" data-code="HND">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/tokyo.png" alt="Tokyo">
+                        <span class="dest-price-tag">From $460</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">Tokyo</h3>
+                        <div class="dest-country">🇯🇵 Japan</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+
+                <!-- Bangkok -->
+                <div class="destination-card" data-code="BKK">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/bangkok.png" alt="Bangkok">
+                        <span class="dest-price-tag">From $290</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">Bangkok</h3>
+                        <div class="dest-country">🇹🇭 Thailand</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+
+                <!-- Sydney -->
+                <div class="destination-card" data-code="SYD">
+                    <div class="dest-img-container">
+                        <img src="assets/images/destinations/sydney.png" alt="Sydney">
+                        <span class="dest-price-tag">From $490</span>
+                    </div>
+                    <div class="dest-content">
+                        <h3 class="dest-name">Sydney</h3>
+                        <div class="dest-country">🇦🇺 Australia</div>
+                        <button class="btn btn-secondary btn-sm explore-dest-btn" style="width: 100%">Explore Destination</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         OFFERS & PROMOTIONS SECTION
+         ========================================== -->
+    <section id="offers" class="offers-section animate-on-scroll" data-animation="animate-fade-in">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Latest Flight Offers</h2>
+                <p class="section-subtitle">Grab these exclusive discounts before they expire</p>
+            </div>
+
+            <div class="offers-grid">
+                <!-- Promo 1 -->
+                <div class="offer-card">
+                    <div>
+                        <span class="offer-badge">Student Special</span>
+                        <h3 class="offer-title">Student Flight discount</h3>
+                        <p class="offer-desc">Enjoy up to 10% flat discount on base fares across all travel classes.</p>
+                    </div>
+                    <div>
+                        <div class="timer-box" data-expiry="2026-07-28T23:59:59">
+                            <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                            <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                            <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                        </div>
+                        <div class="promo-code-container">
+                            <span class="promo-code">STUDENT10</span>
+                            <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Promo 2 -->
+                <div class="offer-card">
+                    <div>
+                        <span class="offer-badge">Holiday Season</span>
+                        <h3 class="offer-title">Festival Mega Deal</h3>
+                        <p class="offer-desc">Book your tickets early for the upcoming holidays and save flat 15%.</p>
+                    </div>
+                    <div>
+                        <div class="timer-box" data-expiry="2026-07-15T12:00:00">
+                            <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                            <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                            <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                        </div>
+                        <div class="promo-code-container">
+                            <span class="promo-code">FESTIVAL15</span>
+                            <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Promo 3 -->
+                <div class="offer-card">
+                    <div>
+                        <span class="offer-badge">First-Time User</span>
+                        <h3 class="offer-title">Early Bird Discount</h3>
+                        <p class="offer-desc">Receive a 5% discount automatically by making your reservation 30+ days early.</p>
+                    </div>
+                    <div>
+                        <div class="timer-box" data-expiry="2026-08-01T00:00:00">
+                            <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                            <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                            <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                        </div>
+                        <div class="promo-code-container">
+                            <span class="promo-code">EARLYBIRD5</span>
+                            <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CUSTOMER REVIEWS SECTION
+         ========================================== -->
+    <section class="animate-on-scroll" data-animation="animate-zoom-in">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Passenger Reviews</h2>
+                <p class="section-subtitle">Read feedback from our valued flyers who booked through FlyNest</p>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <p class="review-text">"FlyNest made booking my business trip to Singapore absolute heaven. The seat selection process was visual and accurate, and the checkout was incredibly fast. Will definitely use again!"</p>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-avatar flex-center">AW</div>
+                        <div class="reviewer-info">
+                            <h4>Alexander Wright</h4>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <p class="review-text">"I saved $120 on our family flights to Dubai using the Credit Card promotion code. The dark mode theme looks very sleek, and the mobile site works brilliantly on my phone."</p>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-avatar flex-center" style="background: hsla(38, 92%, 56%, 0.15); color: var(--secondary);">DM</div>
+                        <div class="reviewer-info">
+                            <h4>David Miller</h4>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <p class="review-text">"Outstanding customer support. I had to clarify check-in baggage limitations and the accordion faq helped. Completed booking instantly on the site. Truly a premium airline aggregator."</p>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-avatar flex-center" style="background: hsla(343, 90%, 60%, 0.15); color: var(--accent);">ER</div>
+                        <div class="reviewer-info">
+                            <h4>Emily Rose</h4>
+                            <div class="rating">★★★★☆</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FAQ ACCORDION SECTION
+         ========================================== -->
+    <section class="offers-section animate-on-scroll" data-animation="animate-slide-up">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common booking and reservation inquiries</p>
+            </div>
+
+            <div class="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">How do I book a flight on FlyNest?</div>
+                    <div class="faq-answer">Booking is simple! Enter your origin and destination airports, choose your departure and return dates, input passenger counts, and click search. Choose your preferred flight card, select seats, fill in passenger details, and confirm checkout!</div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">Can I cancel my ticket online?</div>
+                    <div class="faq-answer">Yes, online cancellations can be performed through the "My Bookings" portal depending on the airline's cancellation policy. Select your ticket and click Cancel. Refund values will be processed to the original payment source.</div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">Is online check-in available?</div>
+                    <div class="faq-answer">Yes, online check-in typically opens 24 to 48 hours before scheduled departure. You can check in using the booking confirmation reference code directly on the specific airline's check-in page.</div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">What documents are required for international travel?</div>
+                    <div class="faq-answer">For international flight departures, you must possess a passport valid for at least 6 months past your travel period. Additionally, depending on nationality and destination country, visas or transit clearances may be required.</div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">Can I change my travel date after booking?</div>
+                    <div class="faq-answer">Yes! Flight reschedules can be done directly by contacting our support team or visiting the airline portal. A date change fee and seat class fare difference may apply depending on the fare class purchased.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section id="contact" class="container animate-on-scroll" data-animation="animate-fade-in">
+        <div class="text-center">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have questions or need support? Our support team is active 24/7</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info-list">
+                <div class="contact-info-item">
+                    <div class="contact-icon-box flex-center">📞</div>
+                    <div class="contact-detail-content">
+                        <h4>Customer Hotline</h4>
+                        <p>+1 (800) 555-NEST (24/7 Support)</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-icon-box flex-center">✉️</div>
+                    <div class="contact-detail-content">
+                        <h4>Email Support</h4>
+                        <p>support@flynest.com / booking@flynest.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-icon-box flex-center">🏢</div>
+                    <div class="contact-detail-content">
+                        <h4>Headquarters</h4>
+                        <p>Suite 404, Aviation Boulevard, New York, NY 10001</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-icon-box flex-center">🕒</div>
+                    <div class="contact-detail-content">
+                        <h4>Office Hours</h4>
+                        <p>Mon - Fri: 9:00 AM - 6:00 PM (EST)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-box">
+                <form id="contact-form" class="checkout-form" style="display: flex; flex-direction: column; gap: 16px;">
+                    <div class="form-group">
+                        <label for="cont-name">Full Name</label>
+                        <input type="text" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cont-email">Email Address</label>
+                        <input type="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cont-subject">Subject</label>
+                        <input type="text" name="subject" placeholder="Need Booking Assistance" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cont-msg">Message</label>
+                        <textarea name="message" rows="4" style="background:var(--bg-surface-elevated); border:1px solid var(--border-glass); border-radius:var(--radius-md); padding:12px; font-size:0.95rem; font-family:inherit; color:inherit; outline:none;" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="margin-bottom: 20px;">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                        </svg>
+                        FlyNest
+                    </a>
+                    <p>FlyNest is a premier digital flight reservation platform. We build visual reservation systems linking travel hubs across the globe.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">𝕏</a>
+                        <a href="#" class="social-icon">f</a>
+                        <a href="#" class="social-icon">in</a>
+                        <a href="#" class="social-icon">🔗</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <div class="footer-links">
+                        <a href="#destinations">Dubai, UAE</a>
+                        <a href="#destinations">Singapore</a>
+                        <a href="#destinations">London, UK</a>
+                        <a href="#destinations">Paris, France</a>
+                        <a href="#destinations">New York, USA</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <div class="footer-links">
+                        <a href="pages/my-bookings.html">Manage Bookings</a>
+                        <a href="pages/contact.html">Support Hotline</a>
+                        <a href="pages/offers.html">Latest Deals</a>
+                        <a href="#search-form">Flight Status</a>
+                        <a href="pages/about.html">Privacy Guidelines</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support Portal</h4>
+                    <div class="footer-links">
+                        <a href="pages/contact.html">Contact Us</a>
+                        <a href="#destinations">Baggage Charges</a>
+                        <a href="pages/about.html">About FlyNest</a>
+                        <a href="#destinations">FAQs</a>
+                        <a href="pages/about.html">Careers</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlyNest Ltd. All Flight details are simulator references.</p>
+                <div style="display:flex; gap: 20px;">
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="back-to-top">▲</div>
+
+    <!-- Loading Animation Screen -->
+    <div class="loading-screen">
+        <div class="spinner"></div>
+        <div class="loading-text">SEARCHING AVAILABLE FLIGHTS...</div>
+    </div>
+
+    <!-- Core Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>

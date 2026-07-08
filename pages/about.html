@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About FlyNest - Our Vision & Services</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER / NAVIGATION BAR
+         ========================================== -->
+    <header class="header sticky">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                </svg>
+                FlyNest
+            </a>
+
+            <nav class="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="flights.html" class="nav-link">Flights</a>
+                <a href="../index.html#destinations" class="nav-link">Destinations</a>
+                <a href="offers.html" class="nav-link">Offers</a>
+                <a href="my-bookings.html" class="nav-link">My Bookings</a>
+                <a href="#" class="nav-link active">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn-icon theme-toggle" title="Toggle Theme"></button>
+                <span class="menu-toggle">☰</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN LAYOUT: ABOUT PAGE
+         ========================================== -->
+    <main class="container" style="margin-top: calc(var(--header-height) + 30px); padding-bottom: 80px;">
+        
+        <!-- Hero Introduction -->
+        <section class="hero-grid" style="grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; padding: 40px 0;">
+            <div class="animate-on-scroll" data-animation="animate-slide-up">
+                <span class="hero-tag">✈️ Our Journey</span>
+                <h2 style="font-size:2.5rem; font-weight:800; margin-bottom:16px; line-height:1.2;">Reimagining the Sky with <span style="background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">FlyNest</span></h2>
+                <p style="color:var(--text-secondary); margin-bottom:20px; font-size:1.05rem;">Launched in 2026, FlyNest serves as a state-of-the-art flight aggregation and reservation system. We believe that booking tickets should be as smooth and elegant as the flight itself.</p>
+                <p style="color:var(--text-secondary); font-size:0.95rem;">From dynamic fare calculation grids to real-time seating indicators, we consolidate flight patterns from the world's leading airlines, providing luxury reservations with the click of a button.</p>
+            </div>
+            <div class="hero-image-wrapper animate-on-scroll" data-animation="animate-zoom-in">
+                <div class="hero-image-card" style="transform:none;">
+                    <img src="../assets/images/destinations/london.png" alt="About Flight Deck" style="height:320px;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Statistics -->
+        <section style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:24px; padding:48px 0; margin-top:20px; border-top:1px solid var(--border-glass); border-bottom:1px solid var(--border-glass);">
+            <div class="text-center animate-on-scroll" data-animation="animate-fade-in" style="padding:16px;">
+                <h2 style="font-size:3rem; font-weight:800; color:var(--primary); line-height:1;">45M+</h2>
+                <p style="color:var(--text-secondary); font-size:0.9rem; font-weight:600; margin-top:10px; text-transform:uppercase; letter-spacing:0.5px;">Passengers Served</p>
+            </div>
+            <div class="text-center animate-on-scroll" data-animation="animate-fade-in" style="padding:16px;">
+                <h2 style="font-size:3rem; font-weight:800; color:var(--secondary); line-height:1;">120+</h2>
+                <p style="color:var(--text-secondary); font-size:0.9rem; font-weight:600; margin-top:10px; text-transform:uppercase; letter-spacing:0.5px;">Global Hubs Connected</p>
+            </div>
+            <div class="text-center animate-on-scroll" data-animation="animate-fade-in" style="padding:16px;">
+                <h2 style="font-size:3rem; font-weight:800; color:var(--accent); line-height:1;">99.8%</h2>
+                <p style="color:var(--text-secondary); font-size:0.9rem; font-weight:600; margin-top:10px; text-transform:uppercase; letter-spacing:0.5px;">System Reliability</p>
+            </div>
+            <div class="text-center animate-on-scroll" data-animation="animate-fade-in" style="padding:16px;">
+                <h2 style="font-size:3rem; font-weight:800; color:var(--success); line-height:1;">24/7</h2>
+                <p style="color:var(--text-secondary); font-size:0.9rem; font-weight:600; margin-top:10px; text-transform:uppercase; letter-spacing:0.5px;">Active Customer Support</p>
+            </div>
+        </section>
+
+        <!-- Our Luxury Fleet Partner Types -->
+        <section class="animate-on-scroll" data-animation="animate-slide-up" style="padding-top:60px;">
+            <div class="text-center">
+                <h3 style="font-size:1.8rem; font-weight:800; margin-bottom:8px;">Aircraft Classifications We Support</h3>
+                <p style="color:var(--text-secondary); font-size:0.95rem; margin-bottom:40px;">Consolidated airliner classes to guarantee your flight comfort</p>
+            </div>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
+                <!-- Aircraft 1 -->
+                <div class="destination-card" style="border-radius:var(--radius-md);">
+                    <div style="height:180px; overflow:hidden;">
+                        <img src="../assets/images/destinations/paris.png" alt="Boeing 777" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div style="padding:24px;">
+                        <h4 style="font-size:1.15rem; font-weight:700; margin-bottom:8px;">Boeing 777-300ER</h4>
+                        <p style="color:var(--text-secondary); font-size:0.85rem; line-height:1.6;">A powerhouse of global flight navigation. Features dynamic twin engines, comfortable multi-class cabins, and advanced satellite Wi-Fi routers.</p>
+                    </div>
+                </div>
+
+                <!-- Aircraft 2 -->
+                <div class="destination-card" style="border-radius:var(--radius-md);">
+                    <div style="height:180px; overflow:hidden;">
+                        <img src="../assets/images/banners/hero_banner.png" alt="Airbus A380" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div style="padding:24px;">
+                        <h4 style="font-size:1.15rem; font-weight:700; margin-bottom:8px;">Airbus A380-800</h4>
+                        <p style="color:var(--text-secondary); font-size:0.85rem; line-height:1.6;">The double-deck flagship jet. Boasts spacious window options, quiet travel decibels, luxury Business suites, and exit-row seating arrays.</p>
+                    </div>
+                </div>
+
+                <!-- Aircraft 3 -->
+                <div class="destination-card" style="border-radius:var(--radius-md);">
+                    <div style="height:180px; overflow:hidden;">
+                        <img src="../assets/images/destinations/newyork.png" alt="Dreamliner" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div style="padding:24px;">
+                        <h4 style="font-size:1.15rem; font-weight:700; margin-bottom:8px;">Boeing 787-9 Dreamliner</h4>
+                        <p style="color:var(--text-secondary); font-size:0.85rem; line-height:1.6;">Engineered with carbon-composite frameworks. Regulates cabin pressures perfectly, reducing flight fatigue and jet lag on ultra-long-haul routes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlyNest Ltd. All Flight details are simulator references.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="back-to-top">▲</div>
+
+    <!-- Core Javascript -->
+    <script src="../script.js"></script>
+</body>
+</html>

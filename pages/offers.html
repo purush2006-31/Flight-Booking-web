@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers & Discount Coupons - FlyNest</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER / NAVIGATION BAR
+         ========================================== -->
+    <header class="header sticky">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                </svg>
+                FlyNest
+            </a>
+
+            <nav class="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="flights.html" class="nav-link">Flights</a>
+                <a href="../index.html#destinations" class="nav-link">Destinations</a>
+                <a href="#" class="nav-link active">Offers</a>
+                <a href="my-bookings.html" class="nav-link">My Bookings</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn-icon theme-toggle" title="Toggle Theme"></button>
+                <span class="menu-toggle">☰</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN LAYOUT: OFFERS GRID
+         ========================================== -->
+    <main class="container" style="margin-top: calc(var(--header-height) + 30px); padding-bottom: 80px;">
+        <div class="text-center">
+            <h2 class="section-title">Special Flights Offers</h2>
+            <p class="section-subtitle">Exclusive coupon codes for FlyNest members. Apply codes during booking checkout for huge discounts.</p>
+        </div>
+
+        <div class="offers-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top:20px;">
+            <!-- Promo 1 -->
+            <div class="offer-card animate-on-scroll" data-animation="animate-slide-up">
+                <div>
+                    <span class="offer-badge">Student Special</span>
+                    <h3 class="offer-title">Student flight discount</h3>
+                    <p class="offer-desc">Flat 10% discount on base tickets. Must present valid student ID card during boarding/check-in.</p>
+                </div>
+                <div>
+                    <div class="timer-box" data-expiry="2026-07-18T23:59:59">
+                        <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                    </div>
+                    <div class="promo-code-container">
+                        <span class="promo-code">STUDENT10</span>
+                        <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promo 2 -->
+            <div class="offer-card animate-on-scroll" data-animation="animate-slide-up">
+                <div>
+                    <span class="offer-badge">Credit Card Offer</span>
+                    <h3 class="offer-title">FlyNest Premier Credit Deal</h3>
+                    <p class="offer-desc">Receive flat 20% discount on select international bookings with flynest credit cards.</p>
+                </div>
+                <div>
+                    <div class="timer-box" data-expiry="2026-07-12T18:00:00">
+                        <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                    </div>
+                    <div class="promo-code-container">
+                        <span class="promo-code">FLYNEST20</span>
+                        <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promo 3 -->
+            <div class="offer-card animate-on-scroll" data-animation="animate-slide-up">
+                <div>
+                    <span class="offer-badge">Festival Offer</span>
+                    <h3 class="offer-title">Festival Mega Travel Special</h3>
+                    <p class="offer-desc">Get flat 15% discount for bookings made to major hubs for vacation season.</p>
+                </div>
+                <div>
+                    <div class="timer-box" data-expiry="2026-07-25T11:59:59">
+                        <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                    </div>
+                    <div class="promo-code-container">
+                        <span class="promo-code">FESTIVAL15</span>
+                        <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promo 4 -->
+            <div class="offer-card animate-on-scroll" data-animation="animate-slide-up">
+                <div>
+                    <span class="offer-badge">Family Pack</span>
+                    <h3 class="offer-title">Family Discount Voucher</h3>
+                    <p class="offer-desc">Save flat 12% on tickets when booking for 3 or more passengers together.</p>
+                </div>
+                <div>
+                    <div class="timer-box" data-expiry="2026-07-29T23:59:00">
+                        <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                    </div>
+                    <div class="promo-code-container">
+                        <span class="promo-code">FAMILY12</span>
+                        <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promo 5 -->
+            <div class="offer-card animate-on-scroll" data-animation="animate-slide-up">
+                <div>
+                    <span class="offer-badge">Early Booker</span>
+                    <h3 class="offer-title">Early Bird Discount</h3>
+                    <p class="offer-desc">Receive a 5% discount automatically by making your reservation 30+ days early.</p>
+                </div>
+                <div>
+                    <div class="timer-box" data-expiry="2026-08-05T00:00:00">
+                        <div class="timer-unit"><span class="timer-val timer-hrs">00</span><span class="timer-lbl">Hrs</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-mins">00</span><span class="timer-lbl">Mins</span></div>
+                        <div class="timer-unit"><span class="timer-val timer-secs">00</span><span class="timer-lbl">Secs</span></div>
+                    </div>
+                    <div class="promo-code-container">
+                        <span class="promo-code">EARLYBIRD5</span>
+                        <span class="copy-btn" title="Copy Promo Code">📋 Copy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Baggage Policy Information Banner -->
+        <section class="checkout-form-box animate-on-scroll" data-animation="animate-fade-in" style="margin-top: 60px;">
+            <h3 style="font-size:1.4rem; font-weight:800; margin-bottom:16px;">🛄 Baggage Policies & Allowances</h3>
+            <p style="color:var(--text-secondary); margin-bottom:20px; font-size:0.95rem;">Understand baggage guidelines and restricted items ahead of your departures.</p>
+            
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:24px;">
+                <div style="background:var(--bg-surface-elevated); padding:20px; border-radius:var(--radius-md); border:1px solid var(--border-glass)">
+                    <h4 style="font-weight:700; font-size:1rem; margin-bottom:8px; color:var(--primary)">Cabin Hand Luggage</h4>
+                    <ul style="font-size:0.85rem; color:var(--text-secondary); display:flex; flex-direction:column; gap:6px;">
+                        <li>• Maximum allowed weight: 7kg (15 lbs) per passenger.</li>
+                        <li>• Dimensions: 55cm x 38cm x 20cm maximum.</li>
+                        <li>• Personal accessory (laptop bag/purse) is allowed free.</li>
+                    </ul>
+                </div>
+
+                <div style="background:var(--bg-surface-elevated); padding:20px; border-radius:var(--radius-md); border:1px solid var(--border-glass)">
+                    <h4 style="font-weight:700; font-size:1rem; margin-bottom:8px; color:var(--secondary)">Check-in Baggage</h4>
+                    <ul style="font-size:0.85rem; color:var(--text-secondary); display:flex; flex-direction:column; gap:6px;">
+                        <li>• Standard weight limit: 23kg (50 lbs) per bag.</li>
+                        <li>• Multiple bags allowed depending on travel class selection.</li>
+                        <li>• Heavy bags (>32kg) cannot be checked due to aviation limits.</li>
+                    </ul>
+                </div>
+
+                <div style="background:var(--bg-surface-elevated); padding:20px; border-radius:var(--radius-md); border:1px solid var(--border-glass)">
+                    <h4 style="font-weight:700; font-size:1rem; margin-bottom:8px; color:var(--accent)">Restricted Items</h4>
+                    <ul style="font-size:0.85rem; color:var(--text-secondary); display:flex; flex-direction:column; gap:6px;">
+                        <li>• Liquids: Max 100ml containers in transparent bags for cabin.</li>
+                        <li>• Power banks & batteries must stay in cabin luggage only.</li>
+                        <li>• Flammables, aerosols, and sharp items are strictly prohibited.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlyNest Ltd. All Flight details are simulator references.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="back-to-top">▲</div>
+
+    <!-- Core Javascript -->
+    <script src="../script.js"></script>
+</body>
+</html>
